@@ -1,12 +1,12 @@
 init:
-	pip3 --disable-pip-version-check --no-cache-dir install poetry;
-	poetry install;
+	curl -LsSf https://astral.sh/uv/install.sh | sh;
+	uv sync;
 
 verify:
-	poetry run jupyter nbconvert --execute --to notebook --inplace main.ipynb
+	uv run jupyter nbconvert --execute --to notebook --inplace main.ipynb
 
 run:
-	poetry run jupyter nbconvert --execute --to notebook --inplace main.ipynb
+	uv run jupyter nbconvert --execute --to notebook --inplace main.ipynb
 
 .PHONY: verify init run
 
