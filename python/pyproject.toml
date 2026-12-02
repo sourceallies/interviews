@@ -7,12 +7,12 @@ dependencies = []
 
 [dependency-groups]
 dev = [
-    "pytest==9.1.1",
-    "pylint==4.0.9",
-    "coverage==7.15.4",
-    "mypy==2.3.0",
+    "pytest==9.2.0",
+    "pylint==4.1.4",
+    "coverage==7.17.3",
+    "mypy==2.4.1",
     "black==26.10.1",
-    "flake8==7.3.0",
+    "flake8==7.5.0",
 ]
 
 [tool.pylint."messages control"]
