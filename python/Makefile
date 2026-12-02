@@ -6,6 +6,7 @@ run:
 	uv run python app/main.py
 
 init:
+	curl -LsSf https://astral.sh/uv/install.sh | sh;
 	uv sync;
 
 .PHONY: verify run init
