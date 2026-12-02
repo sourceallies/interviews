@@ -1,18 +1,21 @@
 # Python Project
 
 ## Tech Stack
- - python 3.12
- - pytest
- - pylint
- - mypy
- - black
- - flake8
- - poetry
+
+- python 3.14
+- pytest
+- pylint
+- mypy
+- black
+- flake8
+- uv
 
 ## Common Commands
+
 - `make init`
-    - build the project
+  - build the project
 - `make verify`
-    - run tests
+  - run tests
 - `make run`
-    - run `main.py`
+  - run `main.py`
+

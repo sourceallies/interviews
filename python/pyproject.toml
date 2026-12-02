@@ -1,23 +1,19 @@
-[tool.poetry]
+[project]
 name = "app"
 version = "0.1.0"
 description = ""
-authors = ["Jake Williamson"]
+requires-python = ">=3.14"
+dependencies = []
 
-[tool.poetry.dependencies]
-python = "^3.10.8"
-
-[tool.poetry.group.dev.dependencies]
-pytest = "9.1.1"
-pylint = "4.0.9"
-coverage = "7.15.4"
-mypy = "2.3.0"
-black = "26.10.1"
-flake8 = "7.3.0"
-
-[build-system]
-requires = ["poetry-core>=1.4.0"]
-build-backend = "poetry.core.masonry.api"
+[dependency-groups]
+dev = [
+    "pytest==9.1.1",
+    "pylint==4.0.9",
+    "coverage==7.15.4",
+    "mypy==2.3.0",
+    "black==26.10.1",
+    "flake8==7.3.0",
+]
 
 [tool.pylint."messages control"]
 disable = [
